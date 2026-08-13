@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>চলো (CHOLO) — গ্রামভিত্তিক ইজিবাইক ও অটোরিকশা সেবা</title>
+    <meta name="description" content="সহজ যাত্রা, নিরাপদ পথ — গ্রামভিত্তিক ইজিবাইক ও অটোরিকশা রাইড শেয়ারিং মোবাইল-ফার্স্ট PWA" />
+    <meta name="theme-color" content="#059669" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="চলো" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+    
+    <meta property="og:title" content="চলো (CHOLO) — গ্রামভিত্তিক ইজিবাইক সেবা" />
+    <meta property="og:description" content="সহজ যাত্রা, নিরাপদ পথ — গ্রামভিত্তিক ইজিবাইক ও অটোরিকশা রাইড শেয়ারিং সেবামঞ্চ।" />
+    <meta property="og:image" content="./assets/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="bg-slate-900 text-slate-100 antialiased selection:bg-emerald-500 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./service-worker.js')
+            .then((reg) => {
+              console.log('[CHOLO] ServiceWorker registration successful:', reg.scope);
+            })
+            .catch((err) => {
+              console.warn('[CHOLO] ServiceWorker registration failed:', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,6 @@
+{
+  "name": "চলো (CHOLO) — গ্রামভিত্তিক ইজিবাইক সেবা",
+  "description": "সহজ যাত্রা, নিরাপদ পথ - বাংলাদেশ গ্রাম ও ইউনিয়নের মোবাইল-ফার্স্ট ইজিবাইক ও অটোরিকশা PWA",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
